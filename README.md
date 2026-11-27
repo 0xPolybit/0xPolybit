@@ -17,32 +17,10 @@ I build **full-stack web applications, AI/ML tools, competitive programming util
 
 ### Featured Projects
 
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
-<p><strong><a href="https://github.com/0xPolybit/cp-ally-ide">CP Ally IDE</a></strong> · <a href="https://cp-ally-ide.vercel.app/">Live</a></p>
-<p>An unofficial companion code editor for competitive programming on Codeforces.</p>
-<p><img src="https://img.shields.io/badge/Java-161B22?style=flat&logo=openjdk&logoColor=ED8B00" alt="Java" /></p>
-</td>
-<td width="50%" valign="top">
-<p><strong><a href="https://github.com/0xPolybit/toonbuilder">ToonBuilder</a></strong> · <a href="https://pypi.org/project/toonbuilder/">PyPI</a></p>
-<p>Converts JSON and XML into TOON, a schema-aware data format for LLM prompts.</p>
-<p><img src="https://img.shields.io/badge/Python-161B22?style=flat&logo=python&logoColor=3776AB" alt="Python" /></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<p><strong><a href="https://github.com/0xPolybit/torque">Torque</a></strong> · <a href="https://torque-torrent.vercel.app">Live</a></p>
-<p>A modern, minimalist torrent client.</p>
-<p><img src="https://img.shields.io/badge/TypeScript-161B22?style=flat&logo=typescript&logoColor=3178C6" alt="TypeScript" /></p>
-</td>
-<td width="50%" valign="top">
-<p><strong><a href="https://github.com/0xPolybit/principl">PrinciPL</a></strong> · <a href="https://princi-pl.vercel.app">Live</a></p>
-<p>An ergonomic programming language, implemented in Rust.</p>
-<p><img src="https://img.shields.io/badge/Rust-161B22?style=flat&logo=rust&logoColor=FFFFFF" alt="Rust" /></p>
-</td>
-</tr>
-</table>
+- Creator of **[CP Ally IDE](https://github.com/0xPolybit/cp-ally-ide)** — an unofficial companion code editor for competitive programming on Codeforces · [Live](https://cp-ally-ide.vercel.app/)
+- Built **[ToonBuilder](https://github.com/0xPolybit/toonbuilder)** — converts JSON and XML into TOON, a schema-aware data format for LLM prompts · [PyPI](https://pypi.org/project/toonbuilder/)
+- Built **[Torque](https://github.com/0xPolybit/torque)** — a modern, minimalist torrent client · [Live](https://torque-torrent.vercel.app)
+- Built **[PrinciPL](https://github.com/0xPolybit/principl)** — an ergonomic programming language implemented in Rust · [Live](https://princi-pl.vercel.app)
 
 ### Experience
 
