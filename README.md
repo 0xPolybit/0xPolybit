@@ -17,10 +17,10 @@ I build **full-stack web applications, AI/ML tools, competitive programming util
 
 ### Featured Projects
 
-- Creator of **[CP Ally IDE](https://github.com/0xPolybit/cp-ally-ide)** — an unofficial companion code editor for competitive programming on Codeforces · [Live](https://cp-ally-ide.vercel.app/)
-- Built **[ToonBuilder](https://github.com/0xPolybit/toonbuilder)** — converts JSON and XML into TOON, a schema-aware data format for LLM prompts · [PyPI](https://pypi.org/project/toonbuilder/)
-- Built **[Torque](https://github.com/0xPolybit/torque)** — a modern, minimalist torrent client · [Live](https://torque-torrent.vercel.app)
-- Built **[PrinciPL](https://github.com/0xPolybit/principl)** — an ergonomic programming language implemented in Rust · [Live](https://princi-pl.vercel.app)
+- **[CP Ally IDE](https://github.com/0xPolybit/cp-ally-ide)** — an unofficial companion code editor for competitive programming on Codeforces · [Live](https://cp-ally-ide.vercel.app/)
+- **[ToonBuilder](https://github.com/0xPolybit/toonbuilder)** — converts JSON and XML into TOON, a schema-aware data format for LLM prompts · [PyPI](https://pypi.org/project/toonbuilder/)
+- **[Torque](https://github.com/0xPolybit/torque)** — a modern, minimalist torrent client · [Live](https://torque-torrent.vercel.app)
+- **[PrinciPL](https://github.com/0xPolybit/principl)** — an ergonomic programming language implemented in Rust · [Live](https://princi-pl.vercel.app)
 
 ### Experience
 
